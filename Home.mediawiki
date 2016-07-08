@@ -7,7 +7,7 @@
 
 # [http://iproduct.org/wp-content/uploads/2016/07/Fullstack_React_Iliev_2016_2.pdf Presentation 2: Introduction to Node.js + Interactive Tutorials.]
 
-# [http://iproduct.org/wp-content/uploads/2016/07/Fullstack_React_Iliev_2016_3.pdf Presentation 3: REST, SOA, AJAX, CORS, RxJS, WebSocket.]
+# [http://iproduct.org/wp-content/uploads/2016/07/Fullstack_React_Iliev_2016_3.pdf Presentation 3: Network Apps: REST, SOA, AJAX, CORS, RxJS, WebSocket.]
 
 
 
