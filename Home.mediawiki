@@ -1,5 +1,8 @@
 ==Welcome to the Full-stack Development with Node.js and React.js wiki!==
 
+=== Course Evaluation Criteria ===
+[https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Practical Exam Evaluation Criteria as .DOCX document in Google Docs (read only)]
+
 === Presentations ===
 
 # [http://iproduct.org/wp-content/uploads/2016/07/Fullstack_React_Iliev_2016_1.pdf Presentation 1: Object-Oriented JavaScript. ECMAScript 6. JS Design Patterns. MV* Patterns.]
