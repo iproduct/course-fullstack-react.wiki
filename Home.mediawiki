@@ -20,6 +20,8 @@
 
 # [http://iproduct.org/wp-content/uploads/2016/07/Fullstack_React_Iliev_2016_6.pdf Presentation 6: React in Depth - Components and Events.]
 
+# [http://iproduct.org/wp-content/uploads/2016/07/Fullstack_React_Iliev_2016_7.pdf Presentation 7: React Components in Depth II (React in Depth - Extended).]
+
 
 
 
